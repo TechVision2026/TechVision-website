@@ -1,4 +1,64 @@
  // ============================================
+// 0. MENU LATERAL RESPONSIVO
+// ============================================
+
+const menuToggle = document.getElementById("menuToggle");
+const navbar = document.getElementById("navbar");
+
+if (menuToggle && navbar) {
+    const menuIcon = menuToggle.querySelector("i");
+
+    function abrirMenu() {
+        navbar.classList.add("open");
+        document.body.classList.add("menu-open");
+        menuToggle.setAttribute("aria-expanded", "true");
+        menuToggle.setAttribute("aria-label", "Fechar menu");
+        if (menuIcon) {
+            menuIcon.classList.remove("fa-bars");
+            menuIcon.classList.add("fa-xmark");
+        }
+    }
+
+    function fecharMenu() {
+        navbar.classList.remove("open");
+        document.body.classList.remove("menu-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Abrir menu");
+        if (menuIcon) {
+            menuIcon.classList.remove("fa-xmark");
+            menuIcon.classList.add("fa-bars");
+        }
+    }
+
+    menuToggle.addEventListener("click", function () {
+        navbar.classList.contains("open") ? fecharMenu() : abrirMenu();
+    });
+
+    navbar.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", fecharMenu);
+    });
+
+    document.addEventListener("click", function (event) {
+        if (navbar.classList.contains("open") &&
+            !navbar.contains(event.target) &&
+            !menuToggle.contains(event.target)) {
+            fecharMenu();
+        }
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape" && navbar.classList.contains("open")) {
+            fecharMenu();
+            menuToggle.focus();
+        }
+    });
+
+    window.addEventListener("resize", function () {
+        if (window.innerWidth > 800) fecharMenu();
+    });
+}
+
+ // ============================================
 // TECHVISION - JAVASCRIPT PRINCIPAL
 // ============================================
 
