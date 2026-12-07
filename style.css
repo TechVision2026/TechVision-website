@@ -314,6 +314,14 @@ button,input,select,textarea{font:inherit}
     padding-top: 20px;
     padding-bottom: 20px;
 }
+
+
+  
+
+.team-photo img {
+    
+    margin-top: 7px;
+}
                 }
 
 @media(max-width:800px){
@@ -344,8 +352,29 @@ button,input,select,textarea{font:inherit}
     .services-grid{grid-template-columns:repeat(2,1fr)}
     .contact-layout{grid-template-columns:1fr}
     .footer-main{grid-template-columns:repeat(2,1fr)}
+
+    .team-photo img {
+    
+    margin-top: 7px;
+}
 }
 
 @media(max-width:560px){
     
-    .logo{font-size:22px}.hero{padding:65px 6%}.hero h1{font-size:39px;letter-spacing:-1.5px}.hero-content>p{font-size:14px}.hero-highlights{gap:20px}.hero-highlights strong{font-size:17px}.hero-art{min-height:340px}.core-card{padding:22px}.orbit{width:330px;height:330px}.orbit-two{width:380px;height:380px}.floating-tag{font-size:9px;padding:8px 10px}.tag-top{right:-5px;top:20px}.tag-bottom{left:-5px;bottom:20px}.section{padding:70px 6%}.about-panel{height:310px}.about-panel strong{font-size:28px}.experience-note{right:-4px}.about-copy h2,.section-heading h2{font-size:30px}.check-grid,.values-grid,.services-grid,.projects-grid,.team-grid{grid-template-columns:1fr}.value-card{padding:23px}.team-photo{height:280px}.contact-details,.contact-form-card{padding:25px 21px}.form-two{grid-template-columns:1fr;gap:0}.footer{padding:48px 6% 18px}.footer-main{grid-template-columns:1fr 1fr;gap:28px 18px}.footer-brand{grid-column:1/-1}.footer-bottom{flex-direction:column;text-align:center}.button{width:100%}.hero-actions{width:100%}}
+    .logo{font-size:22px}.hero{padding:65px 6%}.hero h1{font-size:39px;letter-spacing:-1.5px}
+    .hero-content>p{font-size:14px}.hero-highlights{gap:20px}.hero-highlights strong{font-size:17px}
+    .hero-art{min-height:340px}.core-card{padding:22px}.orbit{width:330px;height:330px}
+    .orbit-two{width:380px;height:380px}.floating-tag{font-size:9px;padding:8px 10px}
+    .tag-top{right:-5px;top:20px}.tag-bottom{left:-5px;bottom:20px}.section{padding:70px 6%}
+    .about-panel{height:310px}.about-panel strong{font-size:28px}.experience-note{right:-4px}
+    .about-copy h2,.section-heading h2{font-size:30px}
+    .check-grid,.values-grid,.services-grid,.projects-grid,.team-grid{grid-template-columns:1fr}.value-card{padding:23px}
+    .team-photo{height:280px}.contact-details,.contact-form-card{padding:25px 21px}
+    .form-two{grid-template-columns:1fr;gap:0}.footer{padding:48px 6% 18px}
+    .footer-main{grid-template-columns:1fr 1fr;gap:28px 18px}.footer-brand{grid-column:1/-1}
+    .footer-bottom{flex-direction:column;text-align:center}.button{width:100%}.hero-actions{width:100%}
+    .team-photo img {
+    
+    margin-top: 7px;
+}
+}
