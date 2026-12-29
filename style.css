@@ -975,3 +975,209 @@ button,input,select,textarea{font:inherit}
     }
 
 }
+
+
+/* =================================
+   CENTRALIZAÇÃO DAS ÓRBITAS
+================================= */
+
+.hero-visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: min(400px, 100%);
+    height: 400px;
+
+    margin-inline: auto;
+    flex-shrink: 0;
+}
+
+.orbit {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.orbit-one {
+    width: 58%;
+    height: 58%;
+}
+
+.orbit-two {
+    width: 78%;
+    height: 78%;
+}
+
+.orbit-three {
+    width: 98%;
+    height: 98%;
+}
+
+.tech-core {
+    position: relative;
+    z-index: 2;
+    flex-shrink: 0;
+}
+
+
+/* =================================
+   FUNDO ANIMADO RESPONSIVO
+================================= */
+
+.background {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+}
+
+#particles {
+    width: 100%;
+    height: 100%;
+}
+
+.ambient-light {
+    max-width: 100vw;
+    pointer-events: none;
+}
+
+.light-three {
+    top: 50%;
+    left: 50%;
+    margin-left: -125px;
+    margin-top: -125px;
+}
+
+
+/* =================================
+   RESPONSIVIDADE PARA TELEMÓVEIS
+================================= */
+
+@media (max-width: 600px) {
+
+    .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        width: 100%;
+        padding: 55px 6% 35px;
+        gap: 25px;
+
+        overflow: hidden;
+    }
+
+    .hero-content {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-visual {
+        width: min(88vw, 360px);
+        height: auto;
+        aspect-ratio: 1 / 1;
+
+        margin: 15px auto;
+        transform: none;
+    }
+
+    .orbit-one {
+        width: 58%;
+        height: 58%;
+    }
+
+    .orbit-two {
+        width: 78%;
+        height: 78%;
+    }
+
+    .orbit-three {
+        width: 98%;
+        height: 98%;
+    }
+
+    .tech-core {
+        width: 110px;
+        height: 110px;
+    }
+
+    .core-inner i {
+        font-size: 48px;
+    }
+
+    .floating-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 17px;
+    }
+
+    .icon-one {
+        top: 8%;
+        left: 8%;
+    }
+
+    .icon-two {
+        top: 20%;
+        right: 5%;
+    }
+
+    .icon-three {
+        bottom: 15%;
+        left: 4%;
+    }
+
+    .icon-four {
+        bottom: 5%;
+        right: 10%;
+    }
+
+    .ambient-light {
+        width: 230px;
+        height: 230px;
+        filter: blur(75px);
+    }
+
+    .light-three {
+        width: 160px;
+        height: 160px;
+        margin-left: -80px;
+        margin-top: -80px;
+    }
+
+}
+
+/* TELEMÓVEIS PEQUENOS */
+
+@media (max-width: 380px) {
+
+    .hero-visual {
+        width: 85vw;
+    }
+
+    .tech-core {
+        width: 95px;
+        height: 95px;
+    }
+
+    .core-inner i {
+        font-size: 40px;
+    }
+
+    .floating-icon {
+        width: 36px;
+        height: 36px;
+        font-size: 14px;
+    }
+
+}
