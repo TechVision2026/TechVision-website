@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+  <!DOCTYPE html>
 <html lang="pt">
 <head>
   <meta charset="UTF-8">
@@ -10,6 +10,18 @@
 </head>
 <body>
 
+   <!-- FUNDO ANIMADO -->
+    <div class="background">
+
+        <div class="ambient-light light-one"></div>
+        <div class="ambient-light light-two"></div>
+        <div class="ambient-light light-three"></div>
+
+        <div class="grid-overlay"></div>
+
+        <canvas id="particles"></canvas>
+
+    </div>
 
   <header class="site-header">
 
@@ -38,57 +50,99 @@
  
   <main>
  
-    <section class="hero" id="inicio">
- 
-      <div class="hero-content">
- 
-        <span class="eyebrow"><span class="eyebrow-line"></span> TECNOLOGIA · INOVAÇÃO · FUTURO</span>
- 
-        <h1>Transformamos ideias em <span>soluções digitais.</span></h1>
- 
-        <p>A TECHVISION desenvolve soluções tecnológicas para ajudar empresas e pessoas a trabalhar melhor, comunicar e crescer num mundo cada vez mais digital.</p>
- 
-        <div class="hero-actions">
-          <a class="button button-primary" href="#servicos">Conhecer serviços <i class="fa-solid fa-arrow-right"></i></a>
-          <a class="button button-outline" href="#contactos">Falar connosco</a>
-        </div>
- 
- 
-        <div class="hero-highlights">
-          <div><strong>Web</strong><span>Presença digital</span></div>
-          <div><strong>IT</strong><span>Suporte e sistemas</span></div>
-          <div><strong>Redes</strong><span>Conectividade</span></div>
-        </div>
- 
-      </div>
- 
-      <div class="hero-art" aria-label="Ilustração abstrata de tecnologia">
- 
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
- 
-        <div class="core-card">
- 
-          <div class="core-top"><span class="pulse"></span> TECHVISION / DIGITAL</div>
- 
-          <div class="core-symbol"><i class="fa-solid fa-microchip"></i></div>
- 
-          <h2>Tecnologia com propósito.</h2>
- 
-          <p>Ideias bem pensadas. Soluções bem construídas.</p>
- 
-          <div class="signal-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
- 
-          <div class="core-bottom"><span>INOVAÇÃO</span><span>CONFIANÇA</span><span>RESULTADOS</span></div>
- 
-        </div>
- 
-        <span class="floating-tag tag-top"><i class="fa-solid fa-code"></i> Desenvolvimento</span>
-        <span class="floating-tag tag-bottom"><i class="fa-solid fa-network-wired"></i> Infraestrutura</span>
- 
-      </div>
- 
-    </section>
+    
+        <!-- HERO -->
+        <section class="hero" id="inicio">
 
+            <div class="hero-content">
+
+                <div class="hero-badge">
+                    <span class="status-dot"></span>
+                    INOVAÇÃO • TECNOLOGIA • FUTURO
+                </div>
+
+                <h1>
+                    Transformamos
+                    <span class="gradient-text">ideias</span>
+                    em soluções
+                    <span class="gradient-text">tecnológicas.</span>
+                </h1>
+
+                <p>
+                    Desenvolvemos soluções digitais inteligentes,
+                    conectando inovação, criatividade e tecnologia
+                    para impulsionar empresas e transformar negócios.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#servicos" class="primary-button">
+                        Explorar soluções
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#sobre" class="secondary-button">
+                        Conhecer a TECHVISION
+                    </a>
+
+                </div>
+
+                <div class="hero-stats">
+
+                    <div class="stat">
+                        <h3>01</h3>
+                        <span>Inovação</span>
+                    </div>
+
+                    <div class="stat">
+                        <h3>02</h3>
+                        <span>Qualidade</span>
+                    </div>
+
+                    <div class="stat">
+                        <h3>03</h3>
+                        <span>Futuro</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ELEMENTO TECNOLÓGICO -->
+            <div class="hero-visual">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit orbit-three"></div>
+
+                <div class="tech-core">
+
+                    <div class="core-inner">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+
+                </div>
+
+                <div class="floating-icon icon-one">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+
+                <div class="floating-icon icon-two">
+                    <i class="fa-solid fa-network-wired"></i>
+                </div>
+
+                <div class="floating-icon icon-three">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+                <div class="floating-icon icon-four">
+                    <i class="fa-solid fa-cloud"></i>
+                </div>
+
+            </div>
+
+        </section>
 
 
     <section class="about section" id="sobre">
@@ -117,7 +171,7 @@
     
         <span class="section-label">SOBRE A TECHVISION</span>
     
-        <h2>Construímos soluções para <span>desafios reais.</span></h2>
+        <h2 style="color: white;">Construímos soluções para <span>desafios reais.</span></h2>
     
         <p>A TECHVISION é uma iniciativa empresarial orientada para a tecnologia, a inovação e a transformação digital. O nosso objetivo é apoiar negócios e particulares com ferramentas e serviços tecnológicos adequados às suas necessidades.</p>
     
@@ -206,7 +260,7 @@
   
       <div class="section-heading">
         <span class="section-label">PORTFÓLIO</span>
-        <h2>Ideias transformadas em <span>projetos.</span></h2>
+        <h2 style="color: white;">Ideias transformadas em <span>projetos.</span></h2>
         <p>Uma seleção de áreas de trabalho que podem integrar o portfólio da TECHVISION.</p>
   
       </div>
@@ -318,7 +372,7 @@
 
     <label>Email
         <input type="email" id="email" name="email"
-               placeholder="nome@email.com" required>
+               placeholder="startuptechvision@gmail.com" required>
     </label>
 
     <label>Serviço pretendido
